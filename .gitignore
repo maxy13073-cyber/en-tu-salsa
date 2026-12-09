@@ -26,3 +26,8 @@ dist-ssr
 
 # Clon del sitio original (solo lectura, no se sube a nuestro repo)
 migration/source/
+
+# Variables de entorno (NUNCA subir: tienen claves)
+.env
+.env.local
+.env.*.local
