@@ -1,0 +1,501 @@
+{
+  "origen": "https://github.com/entusalsa/entusalsa.github.io",
+  "categorias": [
+    {
+      "id": "pastas",
+      "nombre": "Pastas artesanales",
+      "descripcion": "Amasadas a mano, frescas y listas para hervir."
+    },
+    {
+      "id": "salsas",
+      "nombre": "Salsas",
+      "descripcion": "Caseras, para acompañar tu pasta."
+    },
+    {
+      "id": "comidas",
+      "nombre": "Comidas y otras opciones",
+      "descripcion": "Para resolver el almuerzo, la cena o la juntada."
+    }
+  ],
+  "productos": [
+    {
+      "id": "sjq",
+      "categoria": "pastas",
+      "nombre": "Sorrentinos de Jamón y Queso",
+      "descripcion": "x 16 unidades (2 personas).",
+      "precio": 13500,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-01.webp"
+    },
+    {
+      "id": "sver",
+      "categoria": "pastas",
+      "nombre": "Sorrentinos de Verdura",
+      "descripcion": "Espinaca, mix de vegetales y parmesano. x 16 unidades (2 personas).",
+      "precio": 13000,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-02.webp"
+    },
+    {
+      "id": "s4q",
+      "categoria": "pastas",
+      "nombre": "Sorrentinos de 4 Quesos",
+      "descripcion": "Dambo, muzzarella, parmesano y roquefort. x 16 unidades (2 personas).",
+      "precio": 13500,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-03.webp"
+    },
+    {
+      "id": "soso",
+      "categoria": "pastas",
+      "nombre": "Sorrentinos de Osobuco",
+      "descripcion": "Osobuco al malbec con mix de vegetales. x 16 unidades (2 personas).",
+      "precio": 15000,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-04.webp"
+    },
+    {
+      "id": "scal",
+      "categoria": "pastas",
+      "nombre": "Sorrentinos de Calabaza",
+      "descripcion": "Cabutia asada, cebolla caramelizada y muzzarella. x 16 unidades (2 personas).",
+      "precio": 13000,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-05.webp"
+    },
+    {
+      "id": "scap",
+      "categoria": "pastas",
+      "nombre": "Sorrentinos Caprese",
+      "descripcion": "Tomates cherry confitados, albahaca y muzzarella. x 16 unidades (2 personas).",
+      "precio": 13000,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-06.webp"
+    },
+    {
+      "id": "rjr",
+      "categoria": "pastas",
+      "nombre": "Ravioles de Jamón y Ricota",
+      "descripcion": "2 planchas tradicionales (3 o 4 personas aprox.).",
+      "precio": 12500,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-07.webp"
+    },
+    {
+      "id": "rvr",
+      "categoria": "pastas",
+      "nombre": "Ravioles de Verdura y Ricota",
+      "descripcion": "2 planchas tradicionales (3 o 4 personas aprox.).",
+      "precio": 12500,
+      "unidad": {
+        "singular": "pack",
+        "plural": "packs"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-08.webp"
+    },
+    {
+      "id": "nrel",
+      "categoria": "pastas",
+      "nombre": "Ñoquis Rellenos",
+      "descripcion": "Ñoquis de papa rellenos de muzzarella.",
+      "precio": 16000,
+      "unidad": {
+        "singular": "kg",
+        "plural": "kg"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-09.webp"
+    },
+    {
+      "id": "ntrad",
+      "categoria": "pastas",
+      "nombre": "Ñoquis Tradicionales",
+      "descripcion": "Ñoquis de papa.",
+      "precio": 12500,
+      "unidad": {
+        "singular": "kg",
+        "plural": "kg"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-10.webp"
+    },
+    {
+      "id": "fhue",
+      "categoria": "pastas",
+      "nombre": "Fideos al Huevo",
+      "descripcion": "Artesanales.",
+      "precio": 8000,
+      "unidad": {
+        "singular": "kg",
+        "plural": "kg"
+      },
+      "variedades": [
+        "Anchos",
+        "Finos"
+      ],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-11.webp"
+    },
+    {
+      "id": "fver",
+      "categoria": "pastas",
+      "nombre": "Fideos Verdes",
+      "descripcion": "De espinaca, sin colorantes artificiales.",
+      "precio": 9000,
+      "unidad": {
+        "singular": "kg",
+        "plural": "kg"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-12.webp"
+    },
+    {
+      "id": "fmor",
+      "categoria": "pastas",
+      "nombre": "Fideos al Morrón",
+      "descripcion": "Con morrones asados, sin colorantes artificiales.",
+      "precio": 9000,
+      "unidad": {
+        "singular": "kg",
+        "plural": "kg"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-13.webp"
+    },
+    {
+      "id": "cver",
+      "categoria": "pastas",
+      "nombre": "Canelones de Verdura",
+      "descripcion": "Espinaca, mix de vegetales, parmesano y muzzarella. x 6 unidades.",
+      "precio": 9500,
+      "unidad": {
+        "singular": "bandeja",
+        "plural": "bandejas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-14.webp"
+    },
+    {
+      "id": "cpol",
+      "categoria": "pastas",
+      "nombre": "Canelones de Pollo",
+      "descripcion": "Pollo con mix de vegetales y un toque de queso crema. x 6 unidades.",
+      "precio": 10500,
+      "unidad": {
+        "singular": "bandeja",
+        "plural": "bandejas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-15.webp"
+    },
+    {
+      "id": "lasv",
+      "categoria": "pastas",
+      "nombre": "Lasaña de Verdura",
+      "descripcion": "Espinaca y mix de vegetales, jamón, queso y salsa bolognesa. Porción individual.",
+      "precio": 9000,
+      "unidad": {
+        "singular": "porción",
+        "plural": "porciones"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-16.webp"
+    },
+    {
+      "id": "s4qs",
+      "categoria": "salsas",
+      "nombre": "Salsa Cuatro Quesos",
+      "descripcion": "Base de blanca y crema con mix de quesos. x 500 g.",
+      "precio": 10000,
+      "unidad": {
+        "singular": "salsa",
+        "plural": "salsas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-17.webp"
+    },
+    {
+      "id": "sbol",
+      "categoria": "salsas",
+      "nombre": "Salsa Bolognesa",
+      "descripcion": "Carne picada, pimientos, cebolla y tomate triturado. x 500 g.",
+      "precio": 8000,
+      "unidad": {
+        "singular": "salsa",
+        "plural": "salsas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-18.webp"
+    },
+    {
+      "id": "sfil",
+      "categoria": "salsas",
+      "nombre": "Salsa Fileto",
+      "descripcion": "Tomate triturado y mix de verduras salteadas. x 500 g.",
+      "precio": 7000,
+      "unidad": {
+        "singular": "salsa",
+        "plural": "salsas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-19.webp"
+    },
+    {
+      "id": "tver",
+      "categoria": "comidas",
+      "nombre": "Tarta de Verdura",
+      "descripcion": "Congelada.",
+      "precio": 8000,
+      "unidad": {
+        "singular": "tarta",
+        "plural": "tartas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-20.webp"
+    },
+    {
+      "id": "tpol",
+      "categoria": "comidas",
+      "nombre": "Tarta de Pollo",
+      "descripcion": "Congelada.",
+      "precio": 8000,
+      "unidad": {
+        "singular": "tarta",
+        "plural": "tartas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-21.webp"
+    },
+    {
+      "id": "ejq",
+      "categoria": "comidas",
+      "nombre": "Empanadas de Jamón y Queso",
+      "descripcion": "Congeladas. x 1/2 docena.",
+      "precio": 12000,
+      "unidad": {
+        "singular": "media docena",
+        "plural": "medias docenas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-22.webp"
+    },
+    {
+      "id": "epol",
+      "categoria": "comidas",
+      "nombre": "Empanadas de Pollo",
+      "descripcion": "Congeladas. x 1/2 docena.",
+      "precio": 12000,
+      "unidad": {
+        "singular": "media docena",
+        "plural": "medias docenas"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-23.webp"
+    },
+    {
+      "id": "miga",
+      "categoria": "comidas",
+      "nombre": "Triples de Miga de Jamón y Queso",
+      "descripcion": "Precio por kilo.",
+      "precio": 23000,
+      "unidad": {
+        "singular": "kg",
+        "plural": "kg"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-24.webp"
+    },
+    {
+      "id": "pi0",
+      "categoria": "comidas",
+      "nombre": "Postre individual: Cheesecake",
+      "descripcion": "",
+      "precio": 6000,
+      "unidad": {
+        "singular": "postre",
+        "plural": "postres"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-25.webp"
+    },
+    {
+      "id": "pi1",
+      "categoria": "comidas",
+      "nombre": "Postre individual: Chocotorta",
+      "descripcion": "",
+      "precio": 6000,
+      "unidad": {
+        "singular": "postre",
+        "plural": "postres"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-26.webp"
+    },
+    {
+      "id": "pi2",
+      "categoria": "comidas",
+      "nombre": "Postre individual: Postre Oreo",
+      "descripcion": "",
+      "precio": 6000,
+      "unidad": {
+        "singular": "postre",
+        "plural": "postres"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-27.webp"
+    },
+    {
+      "id": "pi3",
+      "categoria": "comidas",
+      "nombre": "Postre individual: Banana Split",
+      "descripcion": "",
+      "precio": 6000,
+      "unidad": {
+        "singular": "postre",
+        "plural": "postres"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-28.webp"
+    },
+    {
+      "id": "pi4",
+      "categoria": "comidas",
+      "nombre": "Postre individual: Brownie",
+      "descripcion": "",
+      "precio": 6000,
+      "unidad": {
+        "singular": "postre",
+        "plural": "postres"
+      },
+      "variedades": [],
+      "solo_por_pedido": false,
+      "imagen": "img/producto-29.webp"
+    },
+    {
+      "id": "t0",
+      "categoria": "comidas",
+      "nombre": "Torta Brownie",
+      "descripcion": "Rinde 8 porciones.",
+      "precio": 33000,
+      "unidad": {
+        "singular": "entera",
+        "plural": "enteras"
+      },
+      "variedades": [],
+      "solo_por_pedido": true,
+      "imagen": "img/producto-30.webp"
+    },
+    {
+      "id": "t1",
+      "categoria": "comidas",
+      "nombre": "Torta Cheesecake",
+      "descripcion": "Rinde 8 porciones.",
+      "precio": 33000,
+      "unidad": {
+        "singular": "entera",
+        "plural": "enteras"
+      },
+      "variedades": [],
+      "solo_por_pedido": true,
+      "imagen": "img/producto-31.webp"
+    },
+    {
+      "id": "t2",
+      "categoria": "comidas",
+      "nombre": "Tarta de Frutillas",
+      "descripcion": "Rinde 8 porciones.",
+      "precio": 16500,
+      "unidad": {
+        "singular": "entera",
+        "plural": "enteras"
+      },
+      "variedades": [],
+      "solo_por_pedido": true,
+      "imagen": "img/producto-32.webp"
+    },
+    {
+      "id": "t3",
+      "categoria": "comidas",
+      "nombre": "Lemon Pie",
+      "descripcion": "Rinde 8 porciones.",
+      "precio": 16500,
+      "unidad": {
+        "singular": "entera",
+        "plural": "enteras"
+      },
+      "variedades": [],
+      "solo_por_pedido": true,
+      "imagen": "img/producto-33.webp"
+    },
+    {
+      "id": "t4",
+      "categoria": "comidas",
+      "nombre": "Tarta Frutal",
+      "descripcion": "Rinde 8 porciones.",
+      "precio": 23000,
+      "unidad": {
+        "singular": "entera",
+        "plural": "enteras"
+      },
+      "variedades": [],
+      "solo_por_pedido": true,
+      "imagen": "img/producto-34.webp"
+    }
+  ]
+}
