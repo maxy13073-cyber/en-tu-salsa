@@ -1,0 +1,71 @@
+# Compila el proyecto y lo publica en GitHub Pages con cada push a main.
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  # Permite correrlo a mano desde la pestaña Actions
+  workflow_dispatch:
+
+# Permisos mínimos: leer el código y publicar en Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Si hay dos push seguidos, se publica solo el último
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+      VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v7
+
+      - name: Revisar las variables de Supabase
+        run: |
+          case "$VITE_SUPABASE_URL" in
+            https://*) ;;
+            *) echo "::error::Falta el secret VITE_SUPABASE_URL o no empieza con https://"; exit 1 ;;
+          esac
+          case "$VITE_SUPABASE_ANON_KEY" in
+            sb_publishable_*) ;;
+            *) echo "::error::VITE_SUPABASE_ANON_KEY falta o no es la clave publishable"; exit 1 ;;
+          esac
+          echo "Variables OK"
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Revisar el código (lint)
+        run: npm run lint
+
+      - name: Compilar
+        run: npm run build
+
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Subir la carpeta dist
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v5

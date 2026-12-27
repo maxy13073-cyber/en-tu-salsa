@@ -4,5 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // El sitio se publica en https://maxy13073-cyber.github.io/en-tu-salsa/
+  // Tiene que coincidir con el nombre del repo, con las dos barras.
+  base: '/en-tu-salsa/',
   plugins: [react(), tailwindcss()],
 })
