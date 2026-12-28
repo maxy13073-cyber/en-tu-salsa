@@ -1,0 +1,142 @@
+{
+  "bucket": "catalogo",
+  "portada": "local/portada.webp",
+  "productos": [
+    {
+      "legacy_id": "sjq",
+      "storage_path": "productos/sjq.webp"
+    },
+    {
+      "legacy_id": "sver",
+      "storage_path": "productos/sver.webp"
+    },
+    {
+      "legacy_id": "s4q",
+      "storage_path": "productos/s4q.webp"
+    },
+    {
+      "legacy_id": "soso",
+      "storage_path": "productos/soso.webp"
+    },
+    {
+      "legacy_id": "scal",
+      "storage_path": "productos/scal.webp"
+    },
+    {
+      "legacy_id": "scap",
+      "storage_path": "productos/scap.webp"
+    },
+    {
+      "legacy_id": "rjr",
+      "storage_path": "productos/rjr.webp"
+    },
+    {
+      "legacy_id": "rvr",
+      "storage_path": "productos/rvr.webp"
+    },
+    {
+      "legacy_id": "nrel",
+      "storage_path": "productos/nrel.webp"
+    },
+    {
+      "legacy_id": "ntrad",
+      "storage_path": "productos/ntrad.webp"
+    },
+    {
+      "legacy_id": "fhue",
+      "storage_path": "productos/fhue.webp"
+    },
+    {
+      "legacy_id": "fver",
+      "storage_path": "productos/fver.webp"
+    },
+    {
+      "legacy_id": "fmor",
+      "storage_path": "productos/fmor.webp"
+    },
+    {
+      "legacy_id": "cver",
+      "storage_path": "productos/cver.webp"
+    },
+    {
+      "legacy_id": "cpol",
+      "storage_path": "productos/cpol.webp"
+    },
+    {
+      "legacy_id": "lasv",
+      "storage_path": "productos/lasv.webp"
+    },
+    {
+      "legacy_id": "s4qs",
+      "storage_path": "productos/s4qs.webp"
+    },
+    {
+      "legacy_id": "sbol",
+      "storage_path": "productos/sbol.webp"
+    },
+    {
+      "legacy_id": "sfil",
+      "storage_path": "productos/sfil.webp"
+    },
+    {
+      "legacy_id": "tver",
+      "storage_path": "productos/tver.webp"
+    },
+    {
+      "legacy_id": "tpol",
+      "storage_path": "productos/tpol.webp"
+    },
+    {
+      "legacy_id": "ejq",
+      "storage_path": "productos/ejq.webp"
+    },
+    {
+      "legacy_id": "epol",
+      "storage_path": "productos/epol.webp"
+    },
+    {
+      "legacy_id": "miga",
+      "storage_path": "productos/miga.webp"
+    },
+    {
+      "legacy_id": "pi0",
+      "storage_path": "productos/pi0.webp"
+    },
+    {
+      "legacy_id": "pi1",
+      "storage_path": "productos/pi1.webp"
+    },
+    {
+      "legacy_id": "pi2",
+      "storage_path": "productos/pi2.webp"
+    },
+    {
+      "legacy_id": "pi3",
+      "storage_path": "productos/pi3.webp"
+    },
+    {
+      "legacy_id": "pi4",
+      "storage_path": "productos/pi4.webp"
+    },
+    {
+      "legacy_id": "t0",
+      "storage_path": "productos/t0.webp"
+    },
+    {
+      "legacy_id": "t1",
+      "storage_path": "productos/t1.webp"
+    },
+    {
+      "legacy_id": "t2",
+      "storage_path": "productos/t2.webp"
+    },
+    {
+      "legacy_id": "t3",
+      "storage_path": "productos/t3.webp"
+    },
+    {
+      "legacy_id": "t4",
+      "storage_path": "productos/t4.webp"
+    }
+  ]
+}
