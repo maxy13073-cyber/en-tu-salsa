@@ -31,3 +31,6 @@ migration/source/
 .env
 .env.local
 .env.*.local
+
+# Página de revisión del catálogo (se genera con verificar_catalogo.mjs)
+migration/revision.html
