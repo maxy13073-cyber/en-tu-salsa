@@ -1,5 +1,5 @@
 {
-  "stock_leido_el": "2026-12-28T00:52:45.111Z",
+  "stock_leido_el": "2026-12-28T03:04:48.859Z",
   "categories": [
     {
       "slug": "pastas-artesanales",
@@ -38,6 +38,7 @@
       "name": "Sorrentinos de Jamón y Queso",
       "description": "x 16 unidades (2 personas).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 1,
       "imagen_origen": "img/producto-01.webp",
       "variants": [
         {
@@ -55,6 +56,7 @@
       "name": "Sorrentinos de Verdura",
       "description": "Espinaca, mix de vegetales y parmesano. x 16 unidades (2 personas).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 2,
       "imagen_origen": "img/producto-02.webp",
       "variants": [
         {
@@ -72,6 +74,7 @@
       "name": "Sorrentinos de 4 Quesos",
       "description": "Dambo, muzzarella, parmesano y roquefort. x 16 unidades (2 personas).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 3,
       "imagen_origen": "img/producto-03.webp",
       "variants": [
         {
@@ -89,6 +92,7 @@
       "name": "Sorrentinos de Osobuco",
       "description": "Osobuco al malbec con mix de vegetales. x 16 unidades (2 personas).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 4,
       "imagen_origen": "img/producto-04.webp",
       "variants": [
         {
@@ -106,6 +110,7 @@
       "name": "Sorrentinos de Calabaza",
       "description": "Cabutia asada, cebolla caramelizada y muzzarella. x 16 unidades (2 personas).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 5,
       "imagen_origen": "img/producto-05.webp",
       "variants": [
         {
@@ -123,6 +128,7 @@
       "name": "Sorrentinos Caprese",
       "description": "Tomates cherry confitados, albahaca y muzzarella. x 16 unidades (2 personas).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 6,
       "imagen_origen": "img/producto-06.webp",
       "variants": [
         {
@@ -140,6 +146,7 @@
       "name": "Ravioles de Jamón y Ricota",
       "description": "2 planchas tradicionales (3 o 4 personas aprox.).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 7,
       "imagen_origen": "img/producto-07.webp",
       "variants": [
         {
@@ -157,6 +164,7 @@
       "name": "Ravioles de Verdura y Ricota",
       "description": "2 planchas tradicionales (3 o 4 personas aprox.).",
       "category_slug": "pastas-artesanales",
+      "sort_order": 8,
       "imagen_origen": "img/producto-08.webp",
       "variants": [
         {
@@ -174,6 +182,7 @@
       "name": "Ñoquis Rellenos",
       "description": "Ñoquis de papa rellenos de muzzarella.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 9,
       "imagen_origen": "img/producto-09.webp",
       "variants": [
         {
@@ -191,6 +200,7 @@
       "name": "Ñoquis Tradicionales",
       "description": "Ñoquis de papa.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 10,
       "imagen_origen": "img/producto-10.webp",
       "variants": [
         {
@@ -208,6 +218,7 @@
       "name": "Fideos al Huevo",
       "description": "Artesanales.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 11,
       "imagen_origen": "img/producto-11.webp",
       "variants": [
         {
@@ -233,6 +244,7 @@
       "name": "Fideos Verdes",
       "description": "De espinaca, sin colorantes artificiales.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 12,
       "imagen_origen": "img/producto-12.webp",
       "variants": [
         {
@@ -250,6 +262,7 @@
       "name": "Fideos al Morrón",
       "description": "Con morrones asados, sin colorantes artificiales.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 13,
       "imagen_origen": "img/producto-13.webp",
       "variants": [
         {
@@ -267,6 +280,7 @@
       "name": "Canelones de Verdura",
       "description": "Espinaca, mix de vegetales, parmesano y muzzarella. x 6 unidades.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 14,
       "imagen_origen": "img/producto-14.webp",
       "variants": [
         {
@@ -284,6 +298,7 @@
       "name": "Canelones de Pollo",
       "description": "Pollo con mix de vegetales y un toque de queso crema. x 6 unidades.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 15,
       "imagen_origen": "img/producto-15.webp",
       "variants": [
         {
@@ -301,6 +316,7 @@
       "name": "Lasaña de Verdura",
       "description": "Espinaca y mix de vegetales, jamón, queso y salsa bolognesa. Porción individual.",
       "category_slug": "pastas-artesanales",
+      "sort_order": 16,
       "imagen_origen": "img/producto-16.webp",
       "variants": [
         {
@@ -318,6 +334,7 @@
       "name": "Salsa Cuatro Quesos",
       "description": "Base de blanca y crema con mix de quesos. x 500 g.",
       "category_slug": "salsas",
+      "sort_order": 1,
       "imagen_origen": "img/producto-17.webp",
       "variants": [
         {
@@ -335,6 +352,7 @@
       "name": "Salsa Bolognesa",
       "description": "Carne picada, pimientos, cebolla y tomate triturado. x 500 g.",
       "category_slug": "salsas",
+      "sort_order": 2,
       "imagen_origen": "img/producto-18.webp",
       "variants": [
         {
@@ -352,6 +370,7 @@
       "name": "Salsa Fileto",
       "description": "Tomate triturado y mix de verduras salteadas. x 500 g.",
       "category_slug": "salsas",
+      "sort_order": 3,
       "imagen_origen": "img/producto-19.webp",
       "variants": [
         {
@@ -369,6 +388,7 @@
       "name": "Tarta de Verdura",
       "description": "Congelada.",
       "category_slug": "comidas-y-otros",
+      "sort_order": 1,
       "imagen_origen": "img/producto-20.webp",
       "variants": [
         {
@@ -386,6 +406,7 @@
       "name": "Tarta de Pollo",
       "description": "Congelada.",
       "category_slug": "comidas-y-otros",
+      "sort_order": 2,
       "imagen_origen": "img/producto-21.webp",
       "variants": [
         {
@@ -403,6 +424,7 @@
       "name": "Empanadas de Jamón y Queso",
       "description": "Congeladas. x 1/2 docena.",
       "category_slug": "comidas-y-otros",
+      "sort_order": 3,
       "imagen_origen": "img/producto-22.webp",
       "variants": [
         {
@@ -420,6 +442,7 @@
       "name": "Empanadas de Pollo",
       "description": "Congeladas. x 1/2 docena.",
       "category_slug": "comidas-y-otros",
+      "sort_order": 4,
       "imagen_origen": "img/producto-23.webp",
       "variants": [
         {
@@ -437,6 +460,7 @@
       "name": "Triples de Miga de Jamón y Queso",
       "description": "Precio por kilo.",
       "category_slug": "comidas-y-otros",
+      "sort_order": 5,
       "imagen_origen": "img/producto-24.webp",
       "variants": [
         {
@@ -454,6 +478,7 @@
       "name": "Cheesecake",
       "description": null,
       "category_slug": "postres",
+      "sort_order": 1,
       "imagen_origen": "img/producto-25.webp",
       "variants": [
         {
@@ -471,6 +496,7 @@
       "name": "Chocotorta",
       "description": null,
       "category_slug": "postres",
+      "sort_order": 2,
       "imagen_origen": "img/producto-26.webp",
       "variants": [
         {
@@ -488,6 +514,7 @@
       "name": "Postre Oreo",
       "description": null,
       "category_slug": "postres",
+      "sort_order": 3,
       "imagen_origen": "img/producto-27.webp",
       "variants": [
         {
@@ -505,6 +532,7 @@
       "name": "Banana Split",
       "description": null,
       "category_slug": "postres",
+      "sort_order": 4,
       "imagen_origen": "img/producto-28.webp",
       "variants": [
         {
@@ -522,6 +550,7 @@
       "name": "Brownie",
       "description": null,
       "category_slug": "postres",
+      "sort_order": 5,
       "imagen_origen": "img/producto-29.webp",
       "variants": [
         {
@@ -539,6 +568,7 @@
       "name": "Torta Brownie",
       "description": "Rinde 8 porciones.",
       "category_slug": "tortas",
+      "sort_order": 1,
       "imagen_origen": "img/producto-30.webp",
       "variants": [
         {
@@ -556,6 +586,7 @@
       "name": "Torta Cheesecake",
       "description": "Rinde 8 porciones.",
       "category_slug": "tortas",
+      "sort_order": 2,
       "imagen_origen": "img/producto-31.webp",
       "variants": [
         {
@@ -573,6 +604,7 @@
       "name": "Tarta de Frutillas",
       "description": "Rinde 8 porciones.",
       "category_slug": "tortas",
+      "sort_order": 3,
       "imagen_origen": "img/producto-32.webp",
       "variants": [
         {
@@ -590,6 +622,7 @@
       "name": "Lemon Pie",
       "description": "Rinde 8 porciones.",
       "category_slug": "tortas",
+      "sort_order": 4,
       "imagen_origen": "img/producto-33.webp",
       "variants": [
         {
@@ -607,6 +640,7 @@
       "name": "Tarta Frutal",
       "description": "Rinde 8 porciones.",
       "category_slug": "tortas",
+      "sort_order": 5,
       "imagen_origen": "img/producto-34.webp",
       "variants": [
         {

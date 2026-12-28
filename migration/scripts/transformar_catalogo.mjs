@@ -151,8 +151,13 @@ async function main() {
     sort_order: i + 1,
   }))
 
+  // Posición de cada producto dentro de su categoría: la misma del sitio viejo
+  const ultimoOrden = new Map()
+
   const products = viejo.productos.map((p) => {
     const grupo = grupoDe.get(p.id)
+    const orden = (ultimoOrden.get(grupo.categoria) ?? 0) + 1
+    ultimoOrden.set(grupo.categoria, orden)
     let availability = 'made_to_order'
     if (!p.solo_por_pedido) {
       availability = stock.get(p.id) ?? 'available'
@@ -163,6 +168,7 @@ async function main() {
       name: p.nombre.replace(/^Postre individual: /, ''),
       description: p.descripcion || null,
       category_slug: grupo.categoria,
+      sort_order: orden,
       imagen_origen: p.imagen,
       variants: grupo.etiquetas.map((label, i) => ({
         label,
