@@ -1,0 +1,623 @@
+{
+  "stock_leido_el": "2026-12-28T00:52:45.111Z",
+  "categories": [
+    {
+      "slug": "pastas-artesanales",
+      "name": "Pastas artesanales",
+      "description": "Amasadas a mano, frescas y listas para hervir.",
+      "sort_order": 1
+    },
+    {
+      "slug": "salsas",
+      "name": "Salsas",
+      "description": "Caseras, para acompañar tu pasta.",
+      "sort_order": 2
+    },
+    {
+      "slug": "postres",
+      "name": "Postres",
+      "description": null,
+      "sort_order": 3
+    },
+    {
+      "slug": "comidas-y-otros",
+      "name": "Comidas y otros",
+      "description": "Para resolver el almuerzo, la cena o la juntada.",
+      "sort_order": 4
+    },
+    {
+      "slug": "tortas",
+      "name": "Tortas",
+      "description": null,
+      "sort_order": 5
+    }
+  ],
+  "products": [
+    {
+      "legacy_id": "sjq",
+      "name": "Sorrentinos de Jamón y Queso",
+      "description": "x 16 unidades (2 personas).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-01.webp",
+      "variants": [
+        {
+          "label": "Pack x 16 unidades",
+          "unit": "pack",
+          "price": 13500,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "sver",
+      "name": "Sorrentinos de Verdura",
+      "description": "Espinaca, mix de vegetales y parmesano. x 16 unidades (2 personas).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-02.webp",
+      "variants": [
+        {
+          "label": "Pack x 16 unidades",
+          "unit": "pack",
+          "price": 13000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "s4q",
+      "name": "Sorrentinos de 4 Quesos",
+      "description": "Dambo, muzzarella, parmesano y roquefort. x 16 unidades (2 personas).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-03.webp",
+      "variants": [
+        {
+          "label": "Pack x 16 unidades",
+          "unit": "pack",
+          "price": 13500,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "soso",
+      "name": "Sorrentinos de Osobuco",
+      "description": "Osobuco al malbec con mix de vegetales. x 16 unidades (2 personas).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-04.webp",
+      "variants": [
+        {
+          "label": "Pack x 16 unidades",
+          "unit": "pack",
+          "price": 15000,
+          "availability": "limited",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "scal",
+      "name": "Sorrentinos de Calabaza",
+      "description": "Cabutia asada, cebolla caramelizada y muzzarella. x 16 unidades (2 personas).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-05.webp",
+      "variants": [
+        {
+          "label": "Pack x 16 unidades",
+          "unit": "pack",
+          "price": 13000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "scap",
+      "name": "Sorrentinos Caprese",
+      "description": "Tomates cherry confitados, albahaca y muzzarella. x 16 unidades (2 personas).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-06.webp",
+      "variants": [
+        {
+          "label": "Pack x 16 unidades",
+          "unit": "pack",
+          "price": 13000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "rjr",
+      "name": "Ravioles de Jamón y Ricota",
+      "description": "2 planchas tradicionales (3 o 4 personas aprox.).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-07.webp",
+      "variants": [
+        {
+          "label": "Pack x 2 planchas",
+          "unit": "pack",
+          "price": 12500,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "rvr",
+      "name": "Ravioles de Verdura y Ricota",
+      "description": "2 planchas tradicionales (3 o 4 personas aprox.).",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-08.webp",
+      "variants": [
+        {
+          "label": "Pack x 2 planchas",
+          "unit": "pack",
+          "price": 12500,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "nrel",
+      "name": "Ñoquis Rellenos",
+      "description": "Ñoquis de papa rellenos de muzzarella.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-09.webp",
+      "variants": [
+        {
+          "label": "1 kg",
+          "unit": "kg",
+          "price": 16000,
+          "availability": "limited",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "ntrad",
+      "name": "Ñoquis Tradicionales",
+      "description": "Ñoquis de papa.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-10.webp",
+      "variants": [
+        {
+          "label": "1 kg",
+          "unit": "kg",
+          "price": 12500,
+          "availability": "limited",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "fhue",
+      "name": "Fideos al Huevo",
+      "description": "Artesanales.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-11.webp",
+      "variants": [
+        {
+          "label": "Finos - 1 kg",
+          "unit": "kg",
+          "price": 8000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        },
+        {
+          "label": "Anchos - 1 kg",
+          "unit": "kg",
+          "price": 8000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "legacy_id": "fver",
+      "name": "Fideos Verdes",
+      "description": "De espinaca, sin colorantes artificiales.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-12.webp",
+      "variants": [
+        {
+          "label": "1 kg",
+          "unit": "kg",
+          "price": 9000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "fmor",
+      "name": "Fideos al Morrón",
+      "description": "Con morrones asados, sin colorantes artificiales.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-13.webp",
+      "variants": [
+        {
+          "label": "1 kg",
+          "unit": "kg",
+          "price": 9000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "cver",
+      "name": "Canelones de Verdura",
+      "description": "Espinaca, mix de vegetales, parmesano y muzzarella. x 6 unidades.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-14.webp",
+      "variants": [
+        {
+          "label": "Bandeja x 6 unidades",
+          "unit": "bandeja",
+          "price": 9500,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "cpol",
+      "name": "Canelones de Pollo",
+      "description": "Pollo con mix de vegetales y un toque de queso crema. x 6 unidades.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-15.webp",
+      "variants": [
+        {
+          "label": "Bandeja x 6 unidades",
+          "unit": "bandeja",
+          "price": 10500,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "lasv",
+      "name": "Lasaña de Verdura",
+      "description": "Espinaca y mix de vegetales, jamón, queso y salsa bolognesa. Porción individual.",
+      "category_slug": "pastas-artesanales",
+      "imagen_origen": "img/producto-16.webp",
+      "variants": [
+        {
+          "label": "Porción individual",
+          "unit": "porción",
+          "price": 9000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "s4qs",
+      "name": "Salsa Cuatro Quesos",
+      "description": "Base de blanca y crema con mix de quesos. x 500 g.",
+      "category_slug": "salsas",
+      "imagen_origen": "img/producto-17.webp",
+      "variants": [
+        {
+          "label": "500 g",
+          "unit": "salsa",
+          "price": 10000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "sbol",
+      "name": "Salsa Bolognesa",
+      "description": "Carne picada, pimientos, cebolla y tomate triturado. x 500 g.",
+      "category_slug": "salsas",
+      "imagen_origen": "img/producto-18.webp",
+      "variants": [
+        {
+          "label": "500 g",
+          "unit": "salsa",
+          "price": 8000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "sfil",
+      "name": "Salsa Fileto",
+      "description": "Tomate triturado y mix de verduras salteadas. x 500 g.",
+      "category_slug": "salsas",
+      "imagen_origen": "img/producto-19.webp",
+      "variants": [
+        {
+          "label": "500 g",
+          "unit": "salsa",
+          "price": 7000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "tver",
+      "name": "Tarta de Verdura",
+      "description": "Congelada.",
+      "category_slug": "comidas-y-otros",
+      "imagen_origen": "img/producto-20.webp",
+      "variants": [
+        {
+          "label": "Unidad",
+          "unit": "tarta",
+          "price": 8000,
+          "availability": "limited",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "tpol",
+      "name": "Tarta de Pollo",
+      "description": "Congelada.",
+      "category_slug": "comidas-y-otros",
+      "imagen_origen": "img/producto-21.webp",
+      "variants": [
+        {
+          "label": "Unidad",
+          "unit": "tarta",
+          "price": 8000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "ejq",
+      "name": "Empanadas de Jamón y Queso",
+      "description": "Congeladas. x 1/2 docena.",
+      "category_slug": "comidas-y-otros",
+      "imagen_origen": "img/producto-22.webp",
+      "variants": [
+        {
+          "label": "Media docena",
+          "unit": "media docena",
+          "price": 12000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "epol",
+      "name": "Empanadas de Pollo",
+      "description": "Congeladas. x 1/2 docena.",
+      "category_slug": "comidas-y-otros",
+      "imagen_origen": "img/producto-23.webp",
+      "variants": [
+        {
+          "label": "Media docena",
+          "unit": "media docena",
+          "price": 12000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "miga",
+      "name": "Triples de Miga de Jamón y Queso",
+      "description": "Precio por kilo.",
+      "category_slug": "comidas-y-otros",
+      "imagen_origen": "img/producto-24.webp",
+      "variants": [
+        {
+          "label": "1 kg",
+          "unit": "kg",
+          "price": 23000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "pi0",
+      "name": "Cheesecake",
+      "description": null,
+      "category_slug": "postres",
+      "imagen_origen": "img/producto-25.webp",
+      "variants": [
+        {
+          "label": "Individual",
+          "unit": "postre",
+          "price": 6000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "pi1",
+      "name": "Chocotorta",
+      "description": null,
+      "category_slug": "postres",
+      "imagen_origen": "img/producto-26.webp",
+      "variants": [
+        {
+          "label": "Individual",
+          "unit": "postre",
+          "price": 6000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "pi2",
+      "name": "Postre Oreo",
+      "description": null,
+      "category_slug": "postres",
+      "imagen_origen": "img/producto-27.webp",
+      "variants": [
+        {
+          "label": "Individual",
+          "unit": "postre",
+          "price": 6000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "pi3",
+      "name": "Banana Split",
+      "description": null,
+      "category_slug": "postres",
+      "imagen_origen": "img/producto-28.webp",
+      "variants": [
+        {
+          "label": "Individual",
+          "unit": "postre",
+          "price": 6000,
+          "availability": "available",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "pi4",
+      "name": "Brownie",
+      "description": null,
+      "category_slug": "postres",
+      "imagen_origen": "img/producto-29.webp",
+      "variants": [
+        {
+          "label": "Individual",
+          "unit": "postre",
+          "price": 6000,
+          "availability": "out_of_stock",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "t0",
+      "name": "Torta Brownie",
+      "description": "Rinde 8 porciones.",
+      "category_slug": "tortas",
+      "imagen_origen": "img/producto-30.webp",
+      "variants": [
+        {
+          "label": "Entera (8 porciones)",
+          "unit": "entera",
+          "price": 33000,
+          "availability": "made_to_order",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "t1",
+      "name": "Torta Cheesecake",
+      "description": "Rinde 8 porciones.",
+      "category_slug": "tortas",
+      "imagen_origen": "img/producto-31.webp",
+      "variants": [
+        {
+          "label": "Entera (8 porciones)",
+          "unit": "entera",
+          "price": 33000,
+          "availability": "made_to_order",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "t2",
+      "name": "Tarta de Frutillas",
+      "description": "Rinde 8 porciones.",
+      "category_slug": "tortas",
+      "imagen_origen": "img/producto-32.webp",
+      "variants": [
+        {
+          "label": "Entera (8 porciones)",
+          "unit": "entera",
+          "price": 16500,
+          "availability": "made_to_order",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "t3",
+      "name": "Lemon Pie",
+      "description": "Rinde 8 porciones.",
+      "category_slug": "tortas",
+      "imagen_origen": "img/producto-33.webp",
+      "variants": [
+        {
+          "label": "Entera (8 porciones)",
+          "unit": "entera",
+          "price": 16500,
+          "availability": "made_to_order",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "legacy_id": "t4",
+      "name": "Tarta Frutal",
+      "description": "Rinde 8 porciones.",
+      "category_slug": "tortas",
+      "imagen_origen": "img/producto-34.webp",
+      "variants": [
+        {
+          "label": "Entera (8 porciones)",
+          "unit": "entera",
+          "price": 23000,
+          "availability": "made_to_order",
+          "stock_quantity": null,
+          "sort_order": 1
+        }
+      ]
+    }
+  ]
+}
