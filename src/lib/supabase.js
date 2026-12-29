@@ -18,4 +18,10 @@ if (supabaseKey.startsWith('sb_secret_')) {
   )
 }
 
-export const supabase = createClient(supabaseUrl, supabaseKey)
+export const supabase = createClient(supabaseUrl, supabaseKey, {
+  auth: {
+    // Los enlaces de "recuperar contraseña" los leemos nosotros en
+    // src/services/auth.js, porque chocan con las rutas con # del sitio.
+    detectSessionInUrl: false,
+  },
+})

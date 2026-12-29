@@ -4,6 +4,11 @@ import HomePage from './features/store/HomePage.jsx'
 import CatalogPage from './features/store/CatalogPage.jsx'
 import CartPage from './features/store/CartPage.jsx'
 import NotFoundPage from './features/store/NotFoundPage.jsx'
+import AuthProvider from './features/admin/AuthProvider.jsx'
+import ProtectedRoute from './features/admin/ProtectedRoute.jsx'
+import LoginPage from './features/admin/LoginPage.jsx'
+import ForgotPasswordPage from './features/admin/ForgotPasswordPage.jsx'
+import NewPasswordPage from './features/admin/NewPasswordPage.jsx'
 import AdminPage from './features/admin/AdminPage.jsx'
 
 export default function App() {
@@ -19,7 +24,17 @@ export default function App() {
         </Route>
 
         {/* Panel administrador: separado, sin el menú de la tienda */}
-        <Route path="/admin" element={<AdminPage />} />
+        <Route path="/admin" element={<AuthProvider />}>
+          {/* Se ven sin haber ingresado */}
+          <Route path="ingresar" element={<LoginPage />} />
+          <Route path="recuperar" element={<ForgotPasswordPage />} />
+          <Route path="nueva-clave" element={<NewPasswordPage />} />
+
+          {/* Solo con sesión de administrador. Las pantallas del panel van acá adentro */}
+          <Route element={<ProtectedRoute />}>
+            <Route index element={<AdminPage />} />
+          </Route>
+        </Route>
       </Routes>
     </HashRouter>
   )
