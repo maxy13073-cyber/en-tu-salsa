@@ -1,6 +1,7 @@
 // Todo lo que el panel lee y escribe de los productos.
 import { supabase } from '../lib/supabase.js'
 import { ultimaPosicion } from '../utils/productos.js'
+import { borrarArchivos, direccionDeFoto, ordenadas } from './fotos.js'
 
 // Con sesión de administrador también llegan los ocultos.
 export async function leerProductos() {
@@ -22,18 +23,9 @@ export async function leerProductos() {
       presentaciones: product_variants
         .filter((v) => v.is_active)
         .sort((a, b) => a.sort_order - b.sort_order),
-      foto: direccionDeFoto(product_images),
+      foto: direccionDeFoto(ordenadas(product_images)[0]?.storage_path),
     })),
   }
-}
-
-// La principal o, si ninguna está marcada, la primera
-function direccionDeFoto(imagenes) {
-  const [foto] = [...imagenes].sort(
-    (a, b) => b.is_main - a.is_main || a.sort_order - b.sort_order,
-  )
-  if (!foto) return null
-  return supabase.storage.from('catalogo').getPublicUrl(foto.storage_path).data.publicUrl
 }
 
 // Nace oculto: todavía no tiene precio ni foto. Va al final de su categoría.
@@ -97,10 +89,5 @@ export async function borrarProducto(id) {
   const { error } = await supabase.from('products').delete().eq('id', id).select('id').single()
   if (error) throw error
 
-  if (imagenes.data.length > 0) {
-    const rutas = imagenes.data.map((i) => i.storage_path)
-    const { error: errorFotos } = await supabase.storage.from('catalogo').remove(rutas)
-    // El producto ya se borró: si falla esto, solo queda un archivo sin uso
-    if (errorFotos) console.error('No se pudieron borrar las fotos', rutas, errorFotos)
-  }
+  await borrarArchivos(imagenes.data.map((i) => i.storage_path))
 }

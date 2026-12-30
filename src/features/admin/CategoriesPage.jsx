@@ -1,15 +1,18 @@
 import { useState } from 'react'
 import { guardarOrden, leerCategorias, mostrarCategoria } from '../../services/categorias.js'
+import { cambiarFotoCategoria, quitarFotoCategoria } from '../../services/fotos.js'
 import { mover, textoCantidad } from '../../utils/categorias.js'
 import Avisos from './Avisos.jsx'
 import { CategoryFormDialog, DeleteCategoryDialog } from './CategoryDialogs.jsx'
+import ConfirmDialog from './ConfirmDialog.jsx'
 import { estiloBoton, estiloBotonPrincipal } from './estilos.js'
+import PhotoDialog from './PhotoDialog.jsx'
 import { useEdicion } from './useEdicion.js'
 
 export default function CategoriesPage() {
   const edicion = useEdicion(leerCategorias)
   const { datos: categorias, setDatos, ocupado, error, limpiar, releer, guardar } = edicion
-  const [ventana, setVentana] = useState(null) // { tipo: 'form' | 'borrar', categoria }
+  const [ventana, setVentana] = useState(null) // { tipo: 'form' | 'foto' | 'quitar' | 'borrar', categoria }
 
   function abrir(tipo, categoria) {
     limpiar()
@@ -61,6 +64,13 @@ export default function CategoriesPage() {
           {categorias.map((categoria, i) => (
             <li key={categoria.id} className="rounded-2xl bg-white p-4 shadow">
               <div className="flex items-start gap-3">
+                {categoria.foto && (
+                  <img
+                    src={categoria.foto}
+                    alt=""
+                    className={`size-16 shrink-0 rounded-lg object-cover ${categoria.is_active ? '' : 'opacity-50'}`}
+                  />
+                )}
                 <div className="min-w-0 flex-1">
                   <h2 className="text-lg font-bold break-words">{categoria.name}</h2>
                   {categoria.description && (
@@ -107,6 +117,26 @@ export default function CategoriesPage() {
                 </button>
                 <button
                   type="button"
+                  aria-label={`${categoria.foto ? 'Cambiar' : 'Agregar'} foto de ${categoria.name}`}
+                  disabled={ocupado}
+                  onClick={() => abrir('foto', categoria)}
+                  className={estiloBoton}
+                >
+                  {categoria.foto ? 'Cambiar foto' : 'Agregar foto'}
+                </button>
+                {categoria.foto && (
+                  <button
+                    type="button"
+                    aria-label={`Quitar foto de ${categoria.name}`}
+                    disabled={ocupado}
+                    onClick={() => abrir('quitar', categoria)}
+                    className={estiloBoton}
+                  >
+                    Quitar foto
+                  </button>
+                )}
+                <button
+                  type="button"
                   aria-label={`${categoria.is_active ? 'Ocultar' : 'Mostrar'} ${categoria.name}`}
                   disabled={ocupado}
                   onClick={() => cambiarVisible(categoria)}
@@ -136,6 +166,28 @@ export default function CategoriesPage() {
           onClose={() => setVentana(null)}
           onSaved={terminar}
         />
+      )}
+      {ventana?.tipo === 'foto' && (
+        <PhotoDialog
+          titulo={`Foto de ${ventana.categoria.name}`}
+          actual={ventana.categoria.foto}
+          onGuardar={(blob) => cambiarFotoCategoria(ventana.categoria, blob)}
+          onClose={() => setVentana(null)}
+          onSaved={terminar}
+        />
+      )}
+      {ventana?.tipo === 'quitar' && (
+        <ConfirmDialog
+          titulo={`Quitar la foto de "${ventana.categoria.name}"`}
+          boton="Quitar foto"
+          onConfirmar={async () => {
+            await quitarFotoCategoria(ventana.categoria)
+            terminar('Foto quitada.')
+          }}
+          onClose={() => setVentana(null)}
+        >
+          <p>La foto se borra para siempre. La categoría y sus productos no cambian.</p>
+        </ConfirmDialog>
       )}
       {ventana?.tipo === 'borrar' && (
         <DeleteCategoryDialog

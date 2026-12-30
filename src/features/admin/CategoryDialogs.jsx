@@ -84,7 +84,7 @@ export function DeleteCategoryDialog({ categoria, categorias, onClose, onDeleted
     setError('')
     setBorrando(true)
     try {
-      await borrarCategoria(categoria.id, tieneProductos ? destino : null)
+      await borrarCategoria(categoria, tieneProductos ? destino : null)
       onDeleted(`Se borró "${categoria.name}".`)
     } catch (err) {
       console.error(err)

@@ -26,7 +26,7 @@ export function mensajeDeErrorDatos(error) {
   if (codigo === 'PT409') {
     return 'La lista cambió desde otro dispositivo y el orden no se guardó. Probá de nuevo.'
   }
-  if (codigo === '42501' || codigo === 'PGRST301' || codigo === 'PGRST303') {
+  if (codigo === '42501' || codigo === 'PGRST301' || codigo === 'PGRST303' || /jwt|row-level security/i.test(detalle)) {
     return 'Tu sesión venció. Cerrá sesión y volvé a ingresar.'
   }
   if (/fetch|network|load failed/i.test(detalle)) {

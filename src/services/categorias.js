@@ -1,17 +1,19 @@
 // Todo lo que el panel lee y escribe de las categorías.
 import { supabase } from '../lib/supabase.js'
 import { slugLibre } from '../utils/categorias.js'
+import { borrarArchivos, direccionDeFoto } from './fotos.js'
 
 // Con sesión de administrador también llegan las ocultas.
 export async function leerCategorias() {
   const { data, error } = await supabase
     .from('categories')
-    .select('id, name, slug, description, sort_order, is_active, products(count)')
+    .select('id, name, slug, description, image_path, sort_order, is_active, products(count)')
     .order('sort_order')
     .order('name')
   if (error) throw error
   return data.map(({ products, ...categoria }) => ({
     ...categoria,
+    foto: direccionDeFoto(categoria.image_path),
     cantidad: products[0]?.count ?? 0,
   }))
 }
@@ -56,7 +58,8 @@ export async function guardarOrden(ids) {
 }
 
 // destino: id de la categoría que recibe los productos (null si está vacía)
-export async function borrarCategoria(id, destino) {
+export async function borrarCategoria({ id, image_path }, destino) {
   const { error } = await supabase.rpc('borrar_categoria', { p_id: id, p_destino: destino })
   if (error) throw error
+  await borrarArchivos([image_path])
 }

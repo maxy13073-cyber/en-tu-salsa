@@ -18,6 +18,8 @@ export default function Dialog({ titulo, ocupado = false, onClose, children }) {
       ref={ref}
       aria-labelledby={idTitulo}
       onCancel={(e) => {
+        // Cancelar el selector de archivos también avisa por acá: no es para la ventana
+        if (e.target !== e.currentTarget) return
         e.preventDefault() // la ventana la cierra React, no el navegador
         if (!ocupado) onClose()
       }}

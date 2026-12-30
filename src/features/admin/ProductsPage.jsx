@@ -237,6 +237,13 @@ function ProductCard({
         >
           Presentaciones y precios
         </Link>
+        <Link
+          to={`/admin/productos/${id}/fotos`}
+          aria-label={`Fotos de ${name}`}
+          className={estiloBoton}
+        >
+          Fotos
+        </Link>
         <button
           type="button"
           aria-label={`Editar ${name}`}
