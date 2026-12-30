@@ -9,7 +9,9 @@ import ProtectedRoute from './features/admin/ProtectedRoute.jsx'
 import LoginPage from './features/admin/LoginPage.jsx'
 import ForgotPasswordPage from './features/admin/ForgotPasswordPage.jsx'
 import NewPasswordPage from './features/admin/NewPasswordPage.jsx'
-import AdminPage from './features/admin/AdminPage.jsx'
+import AdminLayout from './features/admin/AdminLayout.jsx'
+import SummaryPage from './features/admin/SummaryPage.jsx'
+import ComingSoonPage from './features/admin/ComingSoonPage.jsx'
 
 export default function App() {
   return (
@@ -32,7 +34,16 @@ export default function App() {
 
           {/* Solo con sesión de administrador. Las pantallas del panel van acá adentro */}
           <Route element={<ProtectedRoute />}>
-            <Route index element={<AdminPage />} />
+            <Route element={<AdminLayout />}>
+              <Route index element={<SummaryPage />} />
+              {/* Provisorias: cada una se reemplaza en su tarea */}
+              <Route path="stock" element={<ComingSoonPage />} />
+              <Route path="productos" element={<ComingSoonPage />} />
+              <Route path="categorias" element={<ComingSoonPage />} />
+              <Route path="promos" element={<ComingSoonPage />} />
+              <Route path="local" element={<ComingSoonPage />} />
+              <Route path="respaldos" element={<ComingSoonPage />} />
+            </Route>
           </Route>
         </Route>
       </Routes>
