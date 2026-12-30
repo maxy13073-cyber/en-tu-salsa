@@ -13,6 +13,8 @@ import AdminLayout from './features/admin/AdminLayout.jsx'
 import SummaryPage from './features/admin/SummaryPage.jsx'
 import CategoriesPage from './features/admin/CategoriesPage.jsx'
 import ProductsPage from './features/admin/ProductsPage.jsx'
+import VariantsPage from './features/admin/VariantsPage.jsx'
+import StockPage from './features/admin/StockPage.jsx'
 import ComingSoonPage from './features/admin/ComingSoonPage.jsx'
 
 export default function App() {
@@ -38,10 +40,11 @@ export default function App() {
           <Route element={<ProtectedRoute />}>
             <Route element={<AdminLayout />}>
               <Route index element={<SummaryPage />} />
+              <Route path="stock" element={<StockPage />} />
               <Route path="categorias" element={<CategoriesPage />} />
               <Route path="productos" element={<ProductsPage />} />
+              <Route path="productos/:id" element={<VariantsPage />} />
               {/* Provisorias: cada una se reemplaza en su tarea */}
-              <Route path="stock" element={<ComingSoonPage />} />
               <Route path="promos" element={<ComingSoonPage />} />
               <Route path="local" element={<ComingSoonPage />} />
               <Route path="respaldos" element={<ComingSoonPage />} />

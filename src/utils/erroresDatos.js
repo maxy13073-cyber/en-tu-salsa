@@ -11,6 +11,9 @@ export function mensajeDeErrorDatos(error) {
     if (detalle.includes('"combo_items"')) {
       return 'No se puede borrar porque forma parte de un combo. Primero sacalo de ese combo.'
     }
+    if (detalle.includes('is not present in table "products"')) {
+      return 'Este producto ya no existe. Puede que lo hayan borrado desde otro dispositivo.'
+    }
     if (detalle.includes('is not present')) {
       return 'La categoría elegida ya no existe. Cerrá esta ventana, recargá la página y probá de nuevo.'
     }

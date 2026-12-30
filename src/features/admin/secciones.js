@@ -2,11 +2,7 @@
 // "descripcion" se muestra mientras la pantalla todavía no está hecha.
 export const secciones = [
   { ruta: '/admin', nombre: 'Resumen' },
-  {
-    ruta: '/admin/stock',
-    nombre: 'Stock rápido',
-    descripcion: 'Cambiar el estado y la cantidad de cada presentación, todo en una sola lista.',
-  },
+  { ruta: '/admin/stock', nombre: 'Stock rápido' },
   { ruta: '/admin/productos', nombre: 'Productos' },
   { ruta: '/admin/categorias', nombre: 'Categorías' },
   {

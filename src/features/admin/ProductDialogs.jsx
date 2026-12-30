@@ -44,7 +44,7 @@ export function ProductFormDialog({
         onSaved('Cambios guardados.')
       } else {
         await crearProducto(datos, productos)
-        onSaved(`Se creó "${datos.nombre}". Está oculto, al final de su categoría.`, categoriaId)
+        onSaved(`Se creó "${datos.nombre}". Está oculto: ahora cargale una presentación con precio.`, categoriaId)
       }
     } catch (err) {
       console.error(err)

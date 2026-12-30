@@ -9,7 +9,7 @@ export async function leerProductos() {
     supabase
       .from('products')
       .select(
-        'id, name, description, category_id, is_featured, is_published, sort_order, product_variants(is_active), product_images(storage_path, is_main, sort_order)',
+        'id, name, description, category_id, is_featured, is_published, sort_order, product_variants(id, label, price, is_active, sort_order), product_images(storage_path, is_main, sort_order)',
       ),
   ])
   if (categorias.error) throw categorias.error
@@ -19,7 +19,9 @@ export async function leerProductos() {
     categorias: categorias.data,
     productos: productos.data.map(({ product_variants, product_images, ...producto }) => ({
       ...producto,
-      presentaciones: product_variants.filter((v) => v.is_active).length,
+      presentaciones: product_variants
+        .filter((v) => v.is_active)
+        .sort((a, b) => a.sort_order - b.sort_order),
       foto: direccionDeFoto(product_images),
     })),
   }

@@ -1,20 +1,25 @@
 import { useState } from 'react'
+import { Link, useLocation } from 'react-router'
 import {
   guardarOrdenProductos,
   leerProductos,
   publicarProducto,
 } from '../../services/productos.js'
 import { mover, textoCantidad } from '../../utils/categorias.js'
+import { formatoPrecio } from '../../utils/dinero.js'
 import { agrupar, aplicarOrden } from '../../utils/productos.js'
 import Avisos from './Avisos.jsx'
-import { estiloBoton, estiloBotonPrincipal, estiloCampo } from './estilos.js'
+import { estiloBoton, estiloBotonPrincipal } from './estilos.js'
+import Filtros from './Filtros.jsx'
 import { DeleteProductDialog, ProductFormDialog } from './ProductDialogs.jsx'
 import { useEdicion } from './useEdicion.js'
 
 export default function ProductsPage() {
   const edicion = useEdicion(leerProductos)
   const { datos, setDatos, ocupado, error, limpiar, releer, guardar } = edicion
-  const [categoriaId, setCategoriaId] = useState('') // '' = todas
+  // Al volver de las presentaciones, se muestra la categoría de ese producto
+  const { state } = useLocation()
+  const [categoriaId, setCategoriaId] = useState(state?.categoriaId ?? '') // '' = todas
   const [busqueda, setBusqueda] = useState('')
   const [ventana, setVentana] = useState(null) // { tipo: 'form' | 'borrar', producto }
 
@@ -82,32 +87,13 @@ export default function ProductsPage() {
       )}
 
       {categorias.length > 0 && (
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          <label className="block font-medium">
-            Buscar por nombre
-            <input
-              type="search"
-              value={busqueda}
-              onChange={(e) => setBusqueda(e.target.value)}
-              className={estiloCampo}
-            />
-          </label>
-          <label className="block font-medium">
-            Categoría
-            <select
-              value={filtro}
-              onChange={(e) => setCategoriaId(e.target.value)}
-              className={estiloCampo}
-            >
-              <option value="">Todas</option>
-              {categorias.map((c) => (
-                <option key={c.id} value={c.id}>
-                  {c.name}
-                </option>
-              ))}
-            </select>
-          </label>
-        </div>
+        <Filtros
+          categorias={categorias}
+          busqueda={busqueda}
+          onBusqueda={setBusqueda}
+          categoriaId={filtro}
+          onCategoria={setCategoriaId}
+        />
       )}
 
       {buscando && grupos.length > 0 && (
@@ -180,8 +166,8 @@ function ProductCard({
   onVisible,
   onBorrar,
 }) {
-  const { name, description, foto, is_featured, is_published, presentaciones } = producto
-  const sinPresentaciones = presentaciones === 0
+  const { id, name, description, foto, is_featured, is_published, presentaciones } = producto
+  const sinPresentaciones = presentaciones.length === 0
 
   return (
     <li className="rounded-2xl bg-white p-4 shadow">
@@ -201,6 +187,11 @@ function ProductCard({
         <div className="min-w-0 flex-1">
           <h3 className="font-bold break-words">{name}</h3>
           {description && <p className="text-sm break-words">{description}</p>}
+          {presentaciones.map((p) => (
+            <p key={p.id} className="text-sm text-stone-600">
+              {p.label}: <strong>{formatoPrecio(p.price)}</strong>
+            </p>
+          ))}
           {is_featured && <p className="mt-1 text-sm font-medium text-red-900">★ Destacado</p>}
         </div>
         {ordenable && (
@@ -239,6 +230,13 @@ function ProductCard({
       )}
 
       <div className="mt-3 flex flex-wrap gap-2">
+        <Link
+          to={`/admin/productos/${id}`}
+          aria-label={`Presentaciones y precios de ${name}`}
+          className={estiloBoton}
+        >
+          Presentaciones y precios
+        </Link>
         <button
           type="button"
           aria-label={`Editar ${name}`}
