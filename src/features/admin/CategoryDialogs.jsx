@@ -3,23 +3,8 @@ import Dialog from '../../components/Dialog.jsx'
 import { borrarCategoria, crearCategoria, editarCategoria } from '../../services/categorias.js'
 import { nombreRepetido, textoCantidad } from '../../utils/categorias.js'
 import { mensajeDeErrorDatos } from '../../utils/erroresDatos.js'
-import { ErrorMessage, SubmitButton } from './AuthForm.jsx'
-
-const estiloCampo =
-  'mt-1 w-full rounded-lg border border-stone-400 bg-white p-3 text-base focus:outline-2 focus:outline-red-900'
-
-function CancelButton({ onClick, disabled }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      disabled={disabled}
-      className="w-full rounded-lg border border-stone-400 p-3 font-bold hover:bg-stone-100 disabled:opacity-60"
-    >
-      Cancelar
-    </button>
-  )
-}
+import { CancelButton, ErrorMessage, SubmitButton } from './AuthForm.jsx'
+import { estiloCampo } from './estilos.js'
 
 // Sirve para crear (sin "categoria") y para editar (con "categoria")
 export function CategoryFormDialog({ categoria, categorias, onClose, onSaved }) {

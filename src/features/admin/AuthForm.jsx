@@ -79,3 +79,16 @@ export function SubmitButton({ enviando, children }) {
     </button>
   )
 }
+
+export function CancelButton({ onClick, disabled }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={disabled}
+      className="w-full rounded-lg border border-stone-400 p-3 font-bold hover:bg-stone-100 disabled:opacity-60"
+    >
+      Cancelar
+    </button>
+  )
+}

@@ -7,11 +7,7 @@ export const secciones = [
     nombre: 'Stock rápido',
     descripcion: 'Cambiar el estado y la cantidad de cada presentación, todo en una sola lista.',
   },
-  {
-    ruta: '/admin/productos',
-    nombre: 'Productos',
-    descripcion: 'Editar productos, precios, presentaciones y fotos.',
-  },
+  { ruta: '/admin/productos', nombre: 'Productos' },
   { ruta: '/admin/categorias', nombre: 'Categorías' },
   {
     ruta: '/admin/promos',

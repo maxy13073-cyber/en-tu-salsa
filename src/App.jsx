@@ -12,6 +12,7 @@ import NewPasswordPage from './features/admin/NewPasswordPage.jsx'
 import AdminLayout from './features/admin/AdminLayout.jsx'
 import SummaryPage from './features/admin/SummaryPage.jsx'
 import CategoriesPage from './features/admin/CategoriesPage.jsx'
+import ProductsPage from './features/admin/ProductsPage.jsx'
 import ComingSoonPage from './features/admin/ComingSoonPage.jsx'
 
 export default function App() {
@@ -38,9 +39,9 @@ export default function App() {
             <Route element={<AdminLayout />}>
               <Route index element={<SummaryPage />} />
               <Route path="categorias" element={<CategoriesPage />} />
+              <Route path="productos" element={<ProductsPage />} />
               {/* Provisorias: cada una se reemplaza en su tarea */}
               <Route path="stock" element={<ComingSoonPage />} />
-              <Route path="productos" element={<ComingSoonPage />} />
               <Route path="promos" element={<ComingSoonPage />} />
               <Route path="local" element={<ComingSoonPage />} />
               <Route path="respaldos" element={<ComingSoonPage />} />

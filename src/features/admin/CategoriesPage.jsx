@@ -1,70 +1,29 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { guardarOrden, leerCategorias, mostrarCategoria } from '../../services/categorias.js'
 import { mover, textoCantidad } from '../../utils/categorias.js'
-import { mensajeDeErrorDatos } from '../../utils/erroresDatos.js'
-import { ErrorMessage } from './AuthForm.jsx'
+import Avisos from './Avisos.jsx'
 import { CategoryFormDialog, DeleteCategoryDialog } from './CategoryDialogs.jsx'
-
-const estiloBoton =
-  'min-h-11 rounded-lg border border-stone-400 px-3 py-2 font-medium hover:bg-stone-100 disabled:opacity-40'
+import { estiloBoton, estiloBotonPrincipal } from './estilos.js'
+import { useEdicion } from './useEdicion.js'
 
 export default function CategoriesPage() {
-  const [categorias, setCategorias] = useState(null)
-  const [version, setVersion] = useState(0) // al sumar 1 se vuelve a leer la lista
+  const edicion = useEdicion(leerCategorias)
+  const { datos: categorias, setDatos, ocupado, error, limpiar, releer, guardar } = edicion
   const [ventana, setVentana] = useState(null) // { tipo: 'form' | 'borrar', categoria }
-  const [ocupado, setOcupado] = useState(false)
-  const [aviso, setAviso] = useState('')
-  const [error, setError] = useState('')
-
-  useEffect(() => {
-    let vigente = true
-    leerCategorias()
-      .then((datos) => vigente && setCategorias(datos))
-      .catch((e) => {
-        console.error(e)
-        if (vigente) setError(mensajeDeErrorDatos(e))
-      })
-      .finally(() => vigente && setOcupado(false))
-    return () => {
-      vigente = false
-    }
-  }, [version])
-
-  function releer() {
-    setOcupado(true)
-    setVersion((v) => v + 1)
-  }
 
   function abrir(tipo, categoria) {
-    setAviso('')
-    setError('')
+    limpiar()
     setVentana({ tipo, categoria })
   }
 
   function terminar(mensaje) {
     setVentana(null)
-    setAviso(mensaje)
-    releer()
-  }
-
-  // Hace un cambio y, salga bien o mal, vuelve a leer lo que quedó guardado
-  async function guardar(cambio, mensaje) {
-    setAviso('')
-    setError('')
-    setOcupado(true)
-    try {
-      await cambio()
-      setAviso(mensaje)
-    } catch (e) {
-      console.error(e)
-      setError(mensajeDeErrorDatos(e))
-    }
-    releer()
+    releer(mensaje)
   }
 
   function cambiarOrden(indice, paso) {
     const nueva = mover(categorias, indice, paso)
-    setCategorias(nueva) // se ve al instante, mientras se guarda
+    setDatos(nueva) // se ve al instante, mientras se guarda
     guardar(() => guardarOrden(nueva.map((c) => c.id)), 'Orden guardado.')
   }
 
@@ -84,7 +43,7 @@ export default function CategoriesPage() {
             type="button"
             disabled={ocupado}
             onClick={() => abrir('form')}
-            className="rounded-lg bg-red-900 px-4 py-3 font-bold text-white hover:bg-red-800 disabled:opacity-60"
+            className={estiloBotonPrincipal}
           >
             Nueva categoría
           </button>
@@ -92,24 +51,7 @@ export default function CategoriesPage() {
       </div>
       <p className="mt-2 text-stone-600">En la tienda aparecen en este mismo orden.</p>
 
-      <div className="mt-4 space-y-3">
-        <p role="status" className={aviso ? 'rounded-lg bg-green-100 p-3 text-green-950' : 'sr-only'}>
-          {aviso}
-        </p>
-        <ErrorMessage>{error}</ErrorMessage>
-        {error && !categorias && (
-          <button
-            type="button"
-            onClick={() => {
-              setError('')
-              releer()
-            }}
-            className="rounded-lg bg-red-900 px-4 py-3 font-bold text-white hover:bg-red-800"
-          >
-            Reintentar
-          </button>
-        )}
-      </div>
+      <Avisos edicion={edicion} />
 
       {!categorias && !error && <p className="mt-4 text-stone-600">Cargando…</p>}
       {categorias?.length === 0 && <p className="mt-4">Todavía no hay categorías.</p>}
