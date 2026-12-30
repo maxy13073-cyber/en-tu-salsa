@@ -12,11 +12,7 @@ export const secciones = [
     nombre: 'Productos',
     descripcion: 'Editar productos, precios, presentaciones y fotos.',
   },
-  {
-    ruta: '/admin/categorias',
-    nombre: 'Categorías',
-    descripcion: 'Crear, ordenar y ocultar categorías.',
-  },
+  { ruta: '/admin/categorias', nombre: 'Categorías' },
   {
     ruta: '/admin/promos',
     nombre: 'Combos y promos',

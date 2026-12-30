@@ -11,6 +11,7 @@ import ForgotPasswordPage from './features/admin/ForgotPasswordPage.jsx'
 import NewPasswordPage from './features/admin/NewPasswordPage.jsx'
 import AdminLayout from './features/admin/AdminLayout.jsx'
 import SummaryPage from './features/admin/SummaryPage.jsx'
+import CategoriesPage from './features/admin/CategoriesPage.jsx'
 import ComingSoonPage from './features/admin/ComingSoonPage.jsx'
 
 export default function App() {
@@ -36,10 +37,10 @@ export default function App() {
           <Route element={<ProtectedRoute />}>
             <Route element={<AdminLayout />}>
               <Route index element={<SummaryPage />} />
+              <Route path="categorias" element={<CategoriesPage />} />
               {/* Provisorias: cada una se reemplaza en su tarea */}
               <Route path="stock" element={<ComingSoonPage />} />
               <Route path="productos" element={<ComingSoonPage />} />
-              <Route path="categorias" element={<ComingSoonPage />} />
               <Route path="promos" element={<ComingSoonPage />} />
               <Route path="local" element={<ComingSoonPage />} />
               <Route path="respaldos" element={<ComingSoonPage />} />
