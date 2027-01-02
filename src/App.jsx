@@ -16,6 +16,7 @@ import ProductsPage from './features/admin/ProductsPage.jsx'
 import VariantsPage from './features/admin/VariantsPage.jsx'
 import PhotosPage from './features/admin/PhotosPage.jsx'
 import StockPage from './features/admin/StockPage.jsx'
+import PromosPage from './features/admin/PromosPage.jsx'
 import ComingSoonPage from './features/admin/ComingSoonPage.jsx'
 
 export default function App() {
@@ -46,8 +47,8 @@ export default function App() {
               <Route path="productos" element={<ProductsPage />} />
               <Route path="productos/:id" element={<VariantsPage />} />
               <Route path="productos/:id/fotos" element={<PhotosPage />} />
+              <Route path="promos" element={<PromosPage />} />
               {/* Provisorias: cada una se reemplaza en su tarea */}
-              <Route path="promos" element={<ComingSoonPage />} />
               <Route path="local" element={<ComingSoonPage />} />
               <Route path="respaldos" element={<ComingSoonPage />} />
             </Route>

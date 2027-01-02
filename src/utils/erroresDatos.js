@@ -19,6 +19,9 @@ export function mensajeDeErrorDatos(error) {
     }
     return 'No se puede borrar porque tiene productos. Elegí a qué categoría pasarlos.'
   }
+  if (codigo === 'PT422') {
+    return 'Un producto elegido ya no existe. Cerrá esta ventana, recargá la página y probá de nuevo.'
+  }
   if (codigo === '23505') return 'Ya existe otra igual. Probá con otro nombre.'
   if (codigo === 'PGRST116' || codigo === 'PT404') {
     return 'Eso ya no existe. Puede que lo hayan borrado desde otro dispositivo.'

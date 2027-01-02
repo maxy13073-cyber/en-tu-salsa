@@ -1,5 +1,5 @@
 // Todo lo que el panel lee y escribe de las fotos: los archivos (en el bucket
-// "catalogo") y sus datos (en las tablas product_images y categories).
+// "catalogo") y sus datos (en las tablas product_images, categories y combos).
 import { supabase } from '../lib/supabase.js'
 import { rutaNueva } from '../utils/imagenes.js'
 
@@ -60,20 +60,25 @@ export async function borrarFoto(id) {
   await borrarArchivos([ruta])
 }
 
-// Pone o cambia la foto de una categoría
-export async function cambiarFotoCategoria(categoria, blob) {
-  await subirYAnotar(blob, 'categorias', (ruta) => anotarEnCategoria(categoria, ruta))
-  await borrarArchivos([categoria.image_path])
+// Categorías y combos tienen una sola foto, anotada en su propia fila
+export const cambiarFotoCategoria = (categoria, blob) => cambiarFotoUnica('categories', 'categorias', categoria, blob)
+export const quitarFotoCategoria = (categoria) => quitarFotoUnica('categories', categoria)
+export const cambiarFotoCombo = (combo, blob) => cambiarFotoUnica('combos', 'combos', combo, blob)
+export const quitarFotoCombo = (combo) => quitarFotoUnica('combos', combo)
+
+async function cambiarFotoUnica(tabla, carpeta, fila, blob) {
+  await subirYAnotar(blob, carpeta, (ruta) => anotarEnFila(tabla, fila, ruta))
+  await borrarArchivos([fila.image_path])
 }
 
-export async function quitarFotoCategoria(categoria) {
-  const { error } = await anotarEnCategoria(categoria, null)
+async function quitarFotoUnica(tabla, fila) {
+  const { error } = await anotarEnFila(tabla, fila, null)
   if (error) throw error
-  await borrarArchivos([categoria.image_path])
+  await borrarArchivos([fila.image_path])
 }
 
-function anotarEnCategoria({ id, image_path }, ruta) {
-  const cambio = supabase.from('categories').update({ image_path: ruta }).eq('id', id)
+function anotarEnFila(tabla, { id, image_path }, ruta) {
+  const cambio = supabase.from(tabla).update({ image_path: ruta }).eq('id', id)
   // Igual que en cambiarFoto: solo si sigue teniendo la foto que se vio en pantalla
   const seguro = image_path ? cambio.eq('image_path', image_path) : cambio.is('image_path', null)
   return seguro.select('id').single()

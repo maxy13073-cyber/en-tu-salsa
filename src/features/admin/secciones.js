@@ -5,11 +5,7 @@ export const secciones = [
   { ruta: '/admin/stock', nombre: 'Stock rápido' },
   { ruta: '/admin/productos', nombre: 'Productos' },
   { ruta: '/admin/categorias', nombre: 'Categorías' },
-  {
-    ruta: '/admin/promos',
-    nombre: 'Combos y promos',
-    descripcion: 'Armar combos, activar promociones y elegir los destacados.',
-  },
+  { ruta: '/admin/promos', nombre: 'Combos y promos' },
   {
     ruta: '/admin/local',
     nombre: 'Local y horarios',

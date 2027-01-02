@@ -11,6 +11,7 @@ import { mensajeDeErrorDatos } from '../../utils/erroresDatos.js'
 import { ESTADOS, UNIDADES } from '../../utils/presentaciones.js'
 import { CancelButton, ErrorMessage, SubmitButton } from './AuthForm.jsx'
 import { estiloCampo } from './estilos.js'
+import PriceField from './PriceField.jsx'
 
 // Sirve para crear (sin "presentacion") y para editar (con "presentacion").
 // Al editar, el estado y la cantidad se cambian en la lista, no acá.
@@ -92,27 +93,7 @@ export function VariantFormDialog({ productoId, presentacion, presentaciones, on
             ))}
           </datalist>
         </label>
-        <div>
-          <label className="block font-medium">
-            Precio
-            <input
-              type="text"
-              inputMode="numeric"
-              autoComplete="off"
-              required
-              maxLength={12}
-              placeholder="Ej.: 12500"
-              value={precio}
-              onChange={(e) => setPrecio(e.target.value)}
-              className={estiloCampo}
-            />
-          </label>
-          {precioLeido && (
-            <p className="mt-1 text-sm text-stone-600">
-              Se va a ver así: <strong>{formatoPrecio(precioLeido)}</strong>
-            </p>
-          )}
-        </div>
+        <PriceField label="Precio" value={precio} onChange={setPrecio} />
         {!presentacion && (
           <label className="block font-medium">
             Estado
